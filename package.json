@@ -1,0 +1,15 @@
+{
+  "name": "novacel-crm-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CRM de atención al cliente, retención y soporte de líneas para NovaCel.",
+  "scripts": {
+    "start": "node src/main.mjs",
+    "test": "node --test test/*.test.mjs",
+    "check": "node --check src/main.mjs src/server.mjs src/crm-helpers.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
